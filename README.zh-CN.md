@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="128" />
+  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="192" />
 </p>
 
 <h1 align="center">RaisDB — AI 时代的数据库工作台</h1>
@@ -142,17 +142,4 @@ Agent、MCP、向量数据库、CLI、TUI、SSH 以及 20+ 种生产力工具。
 - 🔌 **想要支持的数据库？** [提交请求](https://github.com/RaisDB/raisdb/issues/new?template=connector.yml)
 - 💡 **功能建议？** [告诉我们](https://github.com/RaisDB/raisdb/issues/new?template=feature.yml)
 - 💬 **问题与讨论：** [GitHub Discussions](https://github.com/RaisDB/raisdb/discussions)
-- 🔒 **安全问题：** 参见 [SECURITY.md](./SECURITY.md) · security@raisdb.com
-
-## 路线图
-
-公开路线图见 [ROADMAP.md](./ROADMAP.md)。高票功能请求优先开发 —— 用 👍 投票。
-
-## 更新日志
-
-[CHANGELOG.md](./CHANGELOG.md) —— 自 v0.1 以来的全部版本记录。
-
-## 许可
-
-RaisDB 是**专有软件**。本仓库仅包含产品主页、更新日志和社区反馈渠道 —— 不以任何形式
-分发源代码。软件使用条款详见 [TERMS](./TERMS.md)。RaisDB 名称和徽标归 RaisDB 所有。
+- ✉️ **联系我们：** [raisdb.com/contact](https://raisdb.com/contact)

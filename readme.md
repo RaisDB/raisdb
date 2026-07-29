@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="128" />
+  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="192" />
 </p>
 
 <h1 align="center">RaisDB — The database workbench for the AI era</h1>
@@ -148,20 +148,4 @@ Full list: [raisdb.com/docs/connectors](https://raisdb.com/docs/connectors)
 - 🔌 **Want a connector?** [Request one](https://github.com/RaisDB/raisdb/issues/new?template=connector.yml)
 - 💡 **Feature idea?** [Suggest it](https://github.com/RaisDB/raisdb/issues/new?template=feature.yml)
 - 💬 **Questions & discussion:** [GitHub Discussions](https://github.com/RaisDB/raisdb/discussions)
-- 🔒 **Security issue:** See [SECURITY.md](./SECURITY.md) · security@raisdb.com
-
-## Roadmap
-
-Public roadmap lives in [ROADMAP.md](./ROADMAP.md). Top-voted feature requests
-get shipped first — vote with 👍 on the linked issues.
-
-## Changelog
-
-[CHANGELOG.md](./CHANGELOG.md) — every release since v0.1.
-
-## License
-
-RaisDB is **proprietary software**. This repository contains the product home,
-changelog, and community-feedback channels only — no source code is distributed
-in any form. See [TERMS](./TERMS.md) for use of the application. The RaisDB name
-and logo are trademarks of RaisDB.
+- ✉️ **Contact us:** [raisdb.com/contact](https://raisdb.com/contact)
