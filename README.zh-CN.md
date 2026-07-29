@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="96" />
+  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="128" />
 </p>
 
 <h1 align="center">RaisDB — AI 时代的数据库工作台</h1>
@@ -30,7 +30,11 @@
 </p>
 
 <p align="center">
-  <img src="https://raisdb.com/screenshot/s1.png" alt="RaisDB 截图" width="800" />
+  <img src="https://raisdb.com/screenshot/s2.png" alt="RaisDB 截图" width="260" />
+  &nbsp;&nbsp;
+  <img src="https://raisdb.com/screenshot/s7.png" alt="RaisDB ER 图" width="260" />
+  &nbsp;&nbsp;
+  <img src="https://raisdb.com/screenshot/s6.png" alt="RaisDB SSH 连接" width="260" />
 </p>
 
 ---
@@ -42,7 +46,7 @@
 ## RaisDB 是什么？
 
 一个为现代技术栈打造的**统一数据工作台**。一个应用连接 PostgreSQL、MySQL、MongoDB、
-Redis、Qdrant、ClickHouse、Supabase、Neon、Turso、CSV —— 以及 30+ 种其他数据源。
+Redis、Qdrant、ClickHouse、Supabase、Neon、Turso、CSV —— 以及更多，共 40+ 引擎。
 基于极速 **Rust 核心**，完全在本地运行，永久免费支持最多 3 个连接。
 
 传统工具是为人类手动操作设计的。RaisDB 同时面向 **AI Agent 和人类** —— 内置原生 AI
@@ -118,7 +122,7 @@ Agent、MCP、向量数据库、CLI、TUI、SSH 以及 20+ 种生产力工具。
   <img src="https://raisdb.com/logos/neon.svg" width="44" alt="Neon" />
 </p>
 
-<p align="center"><em>… 以及 30+ 种其他数据源</em></p>
+<p align="center"><em>… 以及更多，共 40+ 引擎</em></p>
 
 完整列表：[raisdb.com/docs/connectors](https://raisdb.com/docs/connectors)
 

@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="96" />
+  <img src="https://raisdb.com/logo.svg" alt="RaisDB" width="128" />
 </p>
 
 <h1 align="center">RaisDB — The database workbench for the AI era</h1>
@@ -30,7 +30,11 @@
 </p>
 
 <p align="center">
-  <img src="https://raisdb.com/screenshot/s1.png" alt="RaisDB Screenshot" width="800" />
+  <img src="https://raisdb.com/screenshot/s2.png" alt="RaisDB Screenshot" width="260" />
+  &nbsp;&nbsp;
+  <img src="https://raisdb.com/screenshot/s7.png" alt="RaisDB ER Diagram" width="260" />
+  &nbsp;&nbsp;
+  <img src="https://raisdb.com/screenshot/s6.png" alt="RaisDB SSH Connections" width="260" />
 </p>
 
 ---
@@ -43,7 +47,7 @@
 ## What is RaisDB?
 
 A **unified data workbench** for the modern stack. One app for PostgreSQL, MySQL,
-MongoDB, Redis, Qdrant, ClickHouse, Supabase, Neon, Turso, CSV — and 30+ more.
+MongoDB, Redis, Qdrant, ClickHouse, Supabase, Neon, Turso, CSV — and many more, 40+ engines in all.
 Built on a blazing-fast **Rust core**, runs locally on your machine, and free
 forever for up to 3 connections.
 
@@ -123,7 +127,7 @@ Free download · No account required · Local-first.
   <img src="https://raisdb.com/logos/neon.svg" width="44" alt="Neon" />
 </p>
 
-<p align="center"><em>… and 30+ more</em></p>
+<p align="center"><em>… and many more — 40+ engines in total</em></p>
 
 Full list: [raisdb.com/docs/connectors](https://raisdb.com/docs/connectors)
 
