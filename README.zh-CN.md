@@ -30,11 +30,11 @@
 </p>
 
 <p align="center">
-  <img src="https://raisdb.com/screenshot/s2.png" alt="RaisDB 截图" width="260" />
-  &nbsp;&nbsp;
-  <img src="https://raisdb.com/screenshot/s7.png" alt="RaisDB ER 图" width="260" />
-  &nbsp;&nbsp;
-  <img src="https://raisdb.com/screenshot/s6.png" alt="RaisDB SSH 连接" width="260" />
+  <img src="https://raisdb.com/screenshot/s2.png" alt="RaisDB 截图" width="800" />
+  <br /><br />
+  <img src="https://raisdb.com/screenshot/s7.png" alt="RaisDB ER 图" width="800" />
+  <br /><br />
+  <img src="https://raisdb.com/screenshot/s6.png" alt="RaisDB SSH 连接" width="800" />
 </p>
 
 ---
