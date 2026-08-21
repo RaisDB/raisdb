@@ -25,6 +25,7 @@
 <p align="center">
   <a href="https://github.com/RaisDB/raisdb/stargazers"><img src="https://img.shields.io/github/stars/RaisDB/raisdb?style=social" alt="GitHub Stars" /></a>
   <a href="https://github.com/RaisDB/raisdb/releases"><img src="https://img.shields.io/github/v/release/RaisDB/raisdb?color=blue" alt="Latest Release" /></a>
+  <a href="https://github.com/RaisDB/raisdb/releases"><img src="https://img.shields.io/github/downloads/RaisDB/raisdb/total?color=blue" alt="Downloads" /></a>
   <a href="https://raisdb.com/download"><img src="https://img.shields.io/badge/platform-macOS%20%C2%B7%20Linux%20%C2%B7%20Windows-blue" alt="Platforms" /></a>
   <a href="https://raisdb.com/pricing"><img src="https://img.shields.io/badge/pricing-Free%20%E2%80%A2%20%249%2Fmo%20Pro-success" alt="Pricing" /></a>
 </p>
